@@ -1,0 +1,310 @@
+﻿cliente_id,nome,sexo,cidade,uf,idade,cadastro
+1,Cliente 1,M,São Paulo,RS,33,2023-04-03
+2,Cliente 2,M,Rio de Janeiro,RJ,55,2024-05-14
+3,Cliente 3,M,São Paulo,RJ,31,2023-04-22
+4,Cliente 4,M,Curitiba,PE,32,2024-07-08
+5,Cliente 5,F,São Paulo,MG,62,2024-05-15
+6,Cliente 6,F,Porto Alegre,MG,31,2023-11-21
+7,Cliente 7,M,Rio de Janeiro,PE,24,2024-01-06
+8,Cliente 8,F,Porto Alegre,SP,64,2024-07-29
+9,Cliente 9,M,Recife,RJ,53,2023-08-24
+10,Cliente 10,F,Curitiba,RJ,20,2023-04-12
+11,Cliente 11,F,Rio de Janeiro,PR,73,2022-07-26
+12,Cliente 12,F,Porto Alegre,CE,58,2024-01-18
+13,Cliente 13,M,Salvador,BA,31,2023-07-01
+14,Cliente 14,M,Belo Horizonte,PR,28,2024-08-04
+15,Cliente 15,F,Porto Alegre,PR,61,2023-10-27
+16,Cliente 16,M,Curitiba,SP,69,2023-10-09
+17,Cliente 17,F,Porto Alegre,RJ,31,2025-03-07
+18,Cliente 18,F,Curitiba,CE,43,2024-07-28
+19,Cliente 19,M,Porto Alegre,MG,33,2025-02-23
+20,Cliente 20,F,Recife,PE,41,2023-03-26
+21,Cliente 21,M,Fortaleza,RJ,66,2022-04-07
+22,Cliente 22,M,Belo Horizonte,MG,68,2024-05-14
+23,Cliente 23,M,Recife,PE,56,2024-08-16
+24,Cliente 24,F,São Paulo,RJ,61,2025-01-04
+25,Cliente 25,F,Salvador,RJ,36,2024-06-09
+26,Cliente 26,M,Fortaleza,SP,79,2023-06-24
+27,Cliente 27,M,Rio de Janeiro,RS,71,2024-11-05
+28,Cliente 28,M,Belo Horizonte,BA,66,2022-11-27
+29,Cliente 29,M,Salvador,CE,19,2022-08-18
+30,Cliente 30,F,Porto Alegre,PR,21,2023-05-09
+31,Cliente 31,M,Rio de Janeiro,CE,70,2022-05-22
+32,Cliente 32,M,Belo Horizonte,CE,78,2025-01-30
+33,Cliente 33,M,Porto Alegre,PE,79,2023-03-10
+34,Cliente 34,M,Porto Alegre,PE,60,2024-02-04
+35,Cliente 35,F,Fortaleza,RJ,33,2023-04-06
+36,Cliente 36,M,Salvador,SP,55,2025-02-08
+37,Cliente 37,M,Curitiba,SP,22,2022-05-01
+38,Cliente 38,M,Rio de Janeiro,SP,73,2023-11-08
+39,Cliente 39,M,Curitiba,RS,60,2024-09-21
+40,Cliente 40,M,Belo Horizonte,CE,33,2024-08-26
+41,Cliente 41,F,Curitiba,RJ,24,2024-06-01
+42,Cliente 42,F,Recife,PE,47,2022-04-21
+43,Cliente 43,M,São Paulo,PE,64,2023-11-26
+44,Cliente 44,M,Curitiba,PR,30,2025-01-03
+45,Cliente 45,F,Belo Horizonte,PE,29,2023-07-25
+46,Cliente 46,F,Curitiba,RJ,46,2025-02-01
+47,Cliente 47,M,São Paulo,SP,80,2022-07-11
+48,Cliente 48,M,Belo Horizonte,PE,49,2024-09-12
+49,Cliente 49,M,Recife,SP,28,2024-02-16
+50,Cliente 50,M,Recife,RS,77,2024-07-20
+51,Cliente 51,F,Recife,CE,27,2023-01-24
+52,Cliente 52,F,Curitiba,SP,55,2025-01-15
+53,Cliente 53,M,Salvador,SP,21,2025-04-11
+54,Cliente 54,F,Belo Horizonte,SP,79,2024-11-06
+55,Cliente 55,M,Belo Horizonte,RJ,56,2022-05-20
+56,Cliente 56,M,Recife,RJ,78,2025-03-12
+57,Cliente 57,M,São Paulo,RJ,44,2025-04-10
+58,Cliente 58,F,Porto Alegre,PR,60,2023-10-06
+59,Cliente 59,M,Porto Alegre,PE,26,2023-09-07
+60,Cliente 60,F,Salvador,RJ,18,2024-07-27
+61,Cliente 61,M,Rio de Janeiro,PR,50,2023-06-28
+62,Cliente 62,M,Salvador,RJ,74,2023-05-16
+63,Cliente 63,F,Porto Alegre,MG,46,2025-01-17
+64,Cliente 64,F,São Paulo,RS,77,2022-08-01
+65,Cliente 65,M,Porto Alegre,RJ,74,2022-08-08
+66,Cliente 66,M,Porto Alegre,RS,56,2023-03-08
+67,Cliente 67,F,Curitiba,RS,50,2024-09-27
+68,Cliente 68,F,São Paulo,RJ,58,2024-05-17
+69,Cliente 69,F,São Paulo,SP,39,2022-09-25
+70,Cliente 70,F,Belo Horizonte,CE,53,2024-05-25
+71,Cliente 71,M,Rio de Janeiro,RJ,78,2022-11-02
+72,Cliente 72,M,Salvador,MG,45,2022-09-19
+73,Cliente 73,M,Porto Alegre,BA,75,2022-03-23
+74,Cliente 74,F,Curitiba,PR,60,2022-07-30
+75,Cliente 75,F,Recife,MG,77,2023-04-30
+76,Cliente 76,M,Belo Horizonte,PE,19,2023-01-03
+77,Cliente 77,F,Recife,PR,35,2022-11-23
+78,Cliente 78,M,Recife,SP,72,2024-08-21
+79,Cliente 79,M,Curitiba,CE,40,2023-09-18
+80,Cliente 80,M,Curitiba,SP,60,2023-01-31
+81,Cliente 81,F,Salvador,RS,73,2022-05-23
+82,Cliente 82,F,Salvador,PE,61,2025-01-03
+83,Cliente 83,F,São Paulo,RJ,74,2023-06-19
+84,Cliente 84,M,Porto Alegre,SP,24,2024-06-08
+85,Cliente 85,F,Salvador,PE,56,2024-11-13
+86,Cliente 86,M,Recife,PR,34,2022-04-01
+87,Cliente 87,F,São Paulo,PR,41,2024-06-02
+88,Cliente 88,M,Salvador,BA,60,2022-09-13
+89,Cliente 89,F,Porto Alegre,PE,38,2024-04-04
+90,Cliente 90,F,Belo Horizonte,PR,44,2024-02-16
+91,Cliente 91,M,Porto Alegre,PE,53,2022-01-01
+92,Cliente 92,F,Porto Alegre,PR,45,2025-04-02
+93,Cliente 93,F,Fortaleza,CE,46,2023-03-14
+94,Cliente 94,F,Belo Horizonte,RJ,36,2024-11-21
+95,Cliente 95,F,Rio de Janeiro,PR,61,2023-09-28
+96,Cliente 96,M,Curitiba,MG,19,2022-04-05
+97,Cliente 97,M,Fortaleza,RJ,47,2024-04-28
+98,Cliente 98,M,Recife,CE,43,2023-05-15
+99,Cliente 99,M,São Paulo,RJ,67,2024-05-20
+100,Cliente 100,M,Belo Horizonte,CE,21,2025-02-15
+101,Cliente 101,M,Rio de Janeiro,CE,26,2024-08-09
+102,Cliente 102,F,Fortaleza,PE,71,2025-01-27
+103,Cliente 103,F,Belo Horizonte,CE,46,2023-06-15
+104,Cliente 104,M,Porto Alegre,CE,58,2023-05-05
+105,Cliente 105,F,Fortaleza,RJ,63,2023-08-09
+106,Cliente 106,M,Porto Alegre,BA,38,2025-01-11
+107,Cliente 107,M,Belo Horizonte,MG,32,2024-02-24
+108,Cliente 108,M,Curitiba,RJ,44,2024-04-14
+109,Cliente 109,F,Fortaleza,PE,21,2023-02-28
+110,Cliente 110,F,Recife,SP,72,2025-03-25
+111,Cliente 111,F,Fortaleza,SP,78,2023-12-22
+112,Cliente 112,F,Recife,PE,52,2025-01-23
+113,Cliente 113,M,Fortaleza,PR,35,2024-06-11
+114,Cliente 114,F,São Paulo,PE,39,2024-04-08
+115,Cliente 115,M,Fortaleza,MG,80,2024-12-29
+116,Cliente 116,M,Recife,SP,23,2024-05-27
+117,Cliente 117,M,Fortaleza,MG,21,2023-06-17
+118,Cliente 118,F,Salvador,PR,47,2023-11-01
+119,Cliente 119,F,Recife,RS,66,2024-05-13
+120,Cliente 120,F,Rio de Janeiro,CE,19,2025-01-09
+121,Cliente 121,M,Salvador,PR,59,2022-05-21
+122,Cliente 122,M,São Paulo,PR,30,2022-02-11
+123,Cliente 123,M,Curitiba,MG,48,2022-08-23
+124,Cliente 124,M,Fortaleza,RS,67,2024-01-26
+125,Cliente 125,M,Rio de Janeiro,MG,79,2023-09-30
+126,Cliente 126,M,São Paulo,RS,54,2024-02-08
+127,Cliente 127,F,Curitiba,RJ,55,2023-05-13
+128,Cliente 128,M,Porto Alegre,RJ,68,2025-03-05
+129,Cliente 129,M,Salvador,PE,60,2024-01-29
+130,Cliente 130,M,Salvador,SP,72,2024-05-10
+131,Cliente 131,F,Rio de Janeiro,PE,79,2024-01-12
+132,Cliente 132,F,Belo Horizonte,PE,29,2024-12-04
+133,Cliente 133,F,Fortaleza,CE,45,2023-07-04
+134,Cliente 134,F,Curitiba,RJ,35,2024-07-12
+135,Cliente 135,M,Fortaleza,PE,39,2022-02-28
+136,Cliente 136,F,Salvador,MG,49,2023-03-11
+137,Cliente 137,F,Porto Alegre,BA,35,2023-07-20
+138,Cliente 138,M,Curitiba,RJ,33,2024-04-12
+139,Cliente 139,F,Curitiba,CE,59,2024-10-02
+140,Cliente 140,F,São Paulo,RJ,36,2023-03-30
+141,Cliente 141,F,Curitiba,RS,60,2025-04-06
+142,Cliente 142,F,Fortaleza,BA,45,2025-02-01
+143,Cliente 143,F,Salvador,CE,35,2023-09-20
+144,Cliente 144,F,Curitiba,RJ,64,2023-01-30
+145,Cliente 145,F,Rio de Janeiro,MG,30,2023-03-20
+146,Cliente 146,F,Porto Alegre,RS,80,2022-07-25
+147,Cliente 147,M,Porto Alegre,PR,41,2023-01-03
+148,Cliente 148,F,São Paulo,MG,35,2022-04-04
+149,Cliente 149,M,Porto Alegre,MG,58,2024-10-02
+150,Cliente 150,M,São Paulo,RS,48,2024-09-07
+151,Cliente 151,F,Salvador,MG,79,2022-04-16
+152,Cliente 152,F,Fortaleza,RJ,70,2022-05-14
+153,Cliente 153,F,Fortaleza,RJ,54,2022-04-20
+154,Cliente 154,M,Belo Horizonte,RS,23,2023-05-24
+155,Cliente 155,M,Recife,PR,67,2024-12-06
+156,Cliente 156,F,Fortaleza,CE,37,2024-05-28
+157,Cliente 157,F,São Paulo,RJ,78,2023-03-02
+158,Cliente 158,M,Porto Alegre,RJ,28,2023-05-07
+159,Cliente 159,M,Rio de Janeiro,MG,18,2024-04-16
+160,Cliente 160,F,Fortaleza,RS,20,2023-04-20
+161,Cliente 161,F,Porto Alegre,CE,22,2023-04-24
+162,Cliente 162,F,Curitiba,PE,25,2025-01-20
+163,Cliente 163,M,Belo Horizonte,RS,70,2022-10-19
+164,Cliente 164,M,São Paulo,MG,68,2023-09-22
+165,Cliente 165,F,Fortaleza,RJ,47,2023-09-15
+166,Cliente 166,F,Porto Alegre,CE,46,2022-06-14
+167,Cliente 167,M,Recife,BA,56,2023-05-28
+168,Cliente 168,M,Rio de Janeiro,PR,79,2025-03-24
+169,Cliente 169,M,Porto Alegre,SP,66,2022-12-25
+170,Cliente 170,F,Fortaleza,RS,29,2025-04-13
+171,Cliente 171,F,Fortaleza,RJ,48,2023-12-14
+172,Cliente 172,F,Salvador,BA,60,2022-08-03
+173,Cliente 173,M,Salvador,PE,62,2024-10-11
+174,Cliente 174,F,Recife,SP,47,2022-06-30
+175,Cliente 175,F,Porto Alegre,BA,25,2024-04-07
+176,Cliente 176,M,Fortaleza,PE,21,2023-01-20
+177,Cliente 177,F,Fortaleza,CE,66,2022-04-16
+178,Cliente 178,M,Porto Alegre,MG,77,2023-08-13
+179,Cliente 179,F,Fortaleza,RJ,19,2023-05-06
+180,Cliente 180,M,Porto Alegre,SP,53,2024-04-15
+181,Cliente 181,M,Curitiba,RJ,47,2022-08-29
+182,Cliente 182,M,Fortaleza,RS,50,2023-07-14
+183,Cliente 183,F,Fortaleza,CE,33,2024-07-24
+184,Cliente 184,M,Recife,PR,76,2024-11-06
+185,Cliente 185,M,Rio de Janeiro,RS,67,2024-04-29
+186,Cliente 186,F,Porto Alegre,SP,36,2023-09-04
+187,Cliente 187,F,Belo Horizonte,CE,52,2024-09-18
+188,Cliente 188,F,Salvador,PE,47,2023-10-22
+189,Cliente 189,M,Curitiba,PE,32,2024-04-21
+190,Cliente 190,M,Salvador,CE,63,2024-02-20
+191,Cliente 191,F,Belo Horizonte,CE,79,2022-03-17
+192,Cliente 192,M,Salvador,RJ,73,2024-06-20
+193,Cliente 193,M,Fortaleza,SP,64,2022-10-23
+194,Cliente 194,F,Belo Horizonte,RJ,48,2023-06-27
+195,Cliente 195,F,Recife,RJ,72,2023-11-04
+196,Cliente 196,F,Salvador,CE,73,2025-01-13
+197,Cliente 197,M,Rio de Janeiro,PR,58,2023-08-12
+198,Cliente 198,M,Rio de Janeiro,PE,80,2022-07-21
+199,Cliente 199,M,Fortaleza,MG,62,2023-09-06
+200,Cliente 200,M,São Paulo,BA,68,2022-04-25
+201,Cliente 201,F,Salvador,BA,45,2022-10-26
+202,Cliente 202,M,Recife,MG,28,2022-12-25
+203,Cliente 203,M,Recife,PR,49,2025-04-09
+204,Cliente 204,M,Curitiba,CE,58,2023-06-05
+205,Cliente 205,F,Porto Alegre,SP,75,2024-08-10
+206,Cliente 206,F,Belo Horizonte,RJ,46,2023-12-09
+207,Cliente 207,F,Recife,RS,47,2023-09-11
+208,Cliente 208,M,Recife,CE,24,2023-05-01
+209,Cliente 209,F,Salvador,RS,62,2023-08-28
+210,Cliente 210,M,Recife,RS,18,2025-03-05
+211,Cliente 211,M,Fortaleza,RS,67,2023-04-17
+212,Cliente 212,F,Curitiba,PR,57,2023-05-29
+213,Cliente 213,M,Rio de Janeiro,SP,37,2024-06-21
+214,Cliente 214,M,Salvador,MG,23,2023-08-28
+215,Cliente 215,F,Recife,MG,30,2022-09-28
+216,Cliente 216,F,Porto Alegre,MG,34,2024-09-13
+217,Cliente 217,F,Salvador,RJ,47,2022-06-04
+218,Cliente 218,M,Curitiba,PE,79,2025-02-15
+219,Cliente 219,F,Rio de Janeiro,PE,18,2023-06-26
+220,Cliente 220,M,Fortaleza,BA,61,2023-06-21
+221,Cliente 221,F,Salvador,RJ,61,2023-04-24
+222,Cliente 222,F,São Paulo,BA,76,2023-03-30
+223,Cliente 223,M,Fortaleza,RS,59,2024-04-16
+224,Cliente 224,M,Belo Horizonte,SP,78,2022-03-18
+225,Cliente 225,F,Fortaleza,RJ,24,2023-04-26
+226,Cliente 226,M,Recife,CE,41,2025-01-11
+227,Cliente 227,F,Belo Horizonte,PE,59,2022-07-22
+228,Cliente 228,F,Recife,RS,20,2024-01-29
+229,Cliente 229,M,Fortaleza,CE,78,2023-04-29
+230,Cliente 230,F,Rio de Janeiro,BA,52,2024-01-05
+231,Cliente 231,M,Recife,RS,30,2022-09-08
+232,Cliente 232,F,Rio de Janeiro,PR,59,2022-02-13
+233,Cliente 233,M,Salvador,PR,26,2025-03-02
+234,Cliente 234,M,Rio de Janeiro,PR,55,2023-03-19
+235,Cliente 235,M,Salvador,MG,68,2022-01-06
+236,Cliente 236,F,Belo Horizonte,MG,52,2023-05-29
+237,Cliente 237,M,Rio de Janeiro,SP,26,2022-01-31
+238,Cliente 238,F,Curitiba,BA,19,2022-12-23
+239,Cliente 239,F,São Paulo,MG,65,2024-05-12
+240,Cliente 240,M,Rio de Janeiro,CE,46,2024-01-12
+241,Cliente 241,M,Fortaleza,PR,78,2022-03-30
+242,Cliente 242,F,Fortaleza,SP,21,2024-09-07
+243,Cliente 243,F,Recife,RJ,49,2024-06-27
+244,Cliente 244,M,Rio de Janeiro,BA,56,2022-10-31
+245,Cliente 245,M,Belo Horizonte,RS,57,2025-04-13
+246,Cliente 246,F,Recife,RS,47,2024-11-01
+247,Cliente 247,F,Rio de Janeiro,RJ,72,2025-02-03
+248,Cliente 248,M,Recife,CE,74,2023-04-13
+249,Cliente 249,F,Salvador,CE,43,2024-05-01
+250,Cliente 250,M,Salvador,PE,38,2023-06-07
+251,Cliente 251,F,Belo Horizonte,CE,22,2022-07-06
+252,Cliente 252,M,Rio de Janeiro,PE,24,2024-02-03
+253,Cliente 253,M,São Paulo,BA,60,2022-09-08
+254,Cliente 254,F,Salvador,PE,73,2022-04-16
+255,Cliente 255,F,Porto Alegre,BA,24,2025-03-29
+256,Cliente 256,M,Belo Horizonte,CE,32,2022-08-10
+257,Cliente 257,F,Salvador,RJ,66,2023-07-25
+258,Cliente 258,M,Recife,SP,56,2023-07-02
+259,Cliente 259,M,Belo Horizonte,RS,62,2023-09-25
+260,Cliente 260,F,Salvador,SP,29,2022-10-21
+261,Cliente 261,F,Rio de Janeiro,MG,65,2022-03-04
+262,Cliente 262,M,Curitiba,PE,44,2024-07-18
+263,Cliente 263,F,Belo Horizonte,BA,37,2023-10-27
+264,Cliente 264,M,São Paulo,MG,28,2022-04-12
+265,Cliente 265,M,Porto Alegre,CE,60,2024-05-18
+266,Cliente 266,F,Fortaleza,PE,35,2023-03-18
+267,Cliente 267,M,Salvador,PE,25,2023-08-04
+268,Cliente 268,F,Porto Alegre,SP,32,2024-03-20
+269,Cliente 269,M,São Paulo,PR,37,2023-03-09
+270,Cliente 270,M,Porto Alegre,RS,38,2022-09-03
+271,Cliente 271,M,Fortaleza,PE,29,2022-09-22
+272,Cliente 272,F,Curitiba,BA,22,2024-03-24
+273,Cliente 273,M,Recife,SP,47,2022-06-09
+274,Cliente 274,F,Recife,PE,63,2024-05-05
+275,Cliente 275,F,Rio de Janeiro,PE,19,2023-10-28
+276,Cliente 276,M,Fortaleza,BA,23,2024-06-13
+277,Cliente 277,M,Curitiba,PE,55,2024-03-31
+278,Cliente 278,M,Recife,RS,65,2023-11-27
+279,Cliente 279,M,Salvador,MG,22,2024-11-11
+280,Cliente 280,M,Curitiba,BA,40,2022-10-30
+281,Cliente 281,M,Rio de Janeiro,MG,34,2023-02-09
+282,Cliente 282,M,Belo Horizonte,RJ,29,2024-10-08
+283,Cliente 283,F,Fortaleza,BA,73,2023-10-10
+284,Cliente 284,M,Fortaleza,RJ,48,2024-06-24
+285,Cliente 285,F,Porto Alegre,SP,40,2024-11-05
+286,Cliente 286,M,Porto Alegre,CE,46,2022-03-19
+287,Cliente 287,M,Salvador,RS,22,2022-07-04
+288,Cliente 288,F,Fortaleza,SP,46,2025-03-16
+289,Cliente 289,M,Salvador,CE,50,2022-11-05
+290,Cliente 290,M,Fortaleza,RJ,69,2023-12-05
+291,Cliente 291,M,Belo Horizonte,SP,33,2024-06-15
+292,Cliente 292,F,Belo Horizonte,BA,41,2023-08-03
+293,Cliente 293,F,Recife,BA,61,2022-04-18
+294,Cliente 294,F,Rio de Janeiro,BA,24,2025-02-16
+295,Cliente 295,F,Porto Alegre,RS,64,2022-11-04
+296,Cliente 296,F,Rio de Janeiro,MG,76,2023-12-18
+297,Cliente 297,F,Recife,MG,56,2022-06-23
+298,Cliente 298,F,Recife,BA,70,2022-09-19
+299,Cliente 299,M,Recife,BA,19,2024-01-13
+300,Cliente 300,F,Belo Horizonte,PR,39,2024-09-22
+301,Cliente 301,M,Curitiba,MG,27,2022-06-08
+302,Cliente 302,F,Rio de Janeiro,SP,60,2023-11-21
+303,Cliente 303,M,Recife,MG,28,2023-01-06
+304,Cliente 304,M,Fortaleza,SP,44,2024-01-17
+305,Cliente 305,M,Fortaleza,RS,66,2024-07-08
+306,Cliente 306,M,Curitiba,RS,79,2024-08-18
+307,Cliente 307,M,Salvador,CE,47,2023-08-01
+308,Cliente 308,F,Recife,MG,70,2023-02-13
+309,Cliente 309,M,Porto Alegre,SP,59,2024-09-11
